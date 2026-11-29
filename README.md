@@ -8,6 +8,8 @@ GATRH is a web application for managing gathering attendance and student follow-
 <details>
 <summary><strong>Key Features</strong></summary>
 
+## Key Features
+
 - Import attendance using a structured text format.
 - Review, validate, and manage attendance records.
 - View attendance summaries and reports with filters.
@@ -24,6 +26,8 @@ GATRH is a web application for managing gathering attendance and student follow-
 <details>
 <summary><strong>User Roles and Access</strong></summary>
 
+## User Roles and Access
+
 | Role | Access and responsibilities |
 |---|---|
 | **Administrator** | Manages system settings, users, programs, and student records. |
@@ -39,6 +43,8 @@ GATRH is a web application for managing gathering attendance and student follow-
 <a id="tech-stack"></a>
 <details>
 <summary><strong>Tech Stack</strong></summary>
+
+## Tech Stack
 
 | Area | Technology |
 |---|---|
@@ -59,6 +65,8 @@ GATRH is a web application for managing gathering attendance and student follow-
 <details>
 <summary><strong>Project Structure</strong></summary>
 
+## Project Structure
+
 ```text
 GATRH-Project/
 ├── backend/   # Laravel API, database, and server-side code
@@ -72,6 +80,8 @@ GATRH-Project/
 <a id="prerequisites"></a>
 <details>
 <summary><strong>Prerequisites</strong></summary>
+
+## Prerequisites
 
 Install the following before setting up the project:
 
@@ -88,6 +98,8 @@ Install the following before setting up the project:
 <a id="local-setup"></a>
 <details>
 <summary><strong>Local Setup</strong></summary>
+
+## local Setup
 
 1. Clone the repository and enter the project folder:
 
@@ -147,6 +159,8 @@ Install the following before setting up the project:
 <details>
 <summary><strong>Environment Configuration</strong></summary>
 
+## Environment Configuration
+
 ### Backend (`backend/.env`)
 
 Set these values for local development:
@@ -179,6 +193,8 @@ Do not commit `.env` files or put production secrets in the README.
 <details>
 <summary><strong>Development Commands</strong></summary>
 
+## Development Commands
+
 Run these commands from the indicated project directory.
 
 | Task | Directory | Command |
@@ -199,6 +215,8 @@ Run these commands from the indicated project directory.
 <details>
 <summary><strong>Deployment Overview</strong></summary>
 
+## Deployment Overview
+
 - **Frontend:** Deployed on Vercel.
 - **Backend:** Deployed on Render.
 - **Production database:** TiDB.
@@ -213,6 +231,8 @@ Set the required environment variables in each hosting service before deploying.
 <a id="versioning-and-change-log"></a>
 <details>
 <summary><strong>Versioning and Change Log</strong></summary>
+
+## Versioning and Change Log
 
 The project uses [Semantic Versioning](https://semver.org/), written as `MAJOR.MINOR.PATCH`:
 
@@ -237,6 +257,8 @@ Project changes are documented here, grouped by version and date.
 <a id="contributing-and-support"></a>
 <details>
 <summary><strong>Contributing and Support</strong></summary>
+
+## Contributing and Support
 
 This project is developed by **Group 6**.
 
